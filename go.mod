@@ -3,7 +3,7 @@ module github.com/podre-Henrique/globin
 go 1.26.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/stretchr/testify v1.12.1
 )
 
